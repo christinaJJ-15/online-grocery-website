@@ -1,0 +1,90 @@
+<html>
+<head>
+    <title>Order Report</title>
+</head>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #42a5f5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.order-list {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.total-amount {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+</style>
+<body>
+    <header>
+        <h1>Orders by Date</h1>
+    </header>
+    <div class="order-list">
+        <ul id="orderList">
+            <!-- Order entries will be added here dynamically -->
+        </ul>
+    </div>
+
+    <script>
+        // Retrieve cart data from local storage
+        const cartData = JSON.parse(localStorage.getItem('cart'));
+    
+        if (cartData) {
+            const orderList = document.getElementById('orderList');
+    
+            // Loop through each delivery date in the cart
+            for (const deliveryDate in cartData) {
+                const orders = cartData[deliveryDate];
+                const totalAmount = orders.reduce((total, item) => total + item.price * item.quantity, 0);
+    
+                const dateHeader = document.createElement('h3');
+                dateHeader.textContent = `Orders for ${deliveryDate}`;
+                orderList.appendChild(dateHeader);
+    
+                orders.forEach(item => {
+                    const orderItem = document.createElement('li');
+                    orderItem.textContent = `Product: ${item.name}, Quantity: ${item.quantity}, Price: Rs.${(item.price * item.quantity).toFixed(2)}`;
+                    orderList.appendChild(orderItem);
+                });
+    
+                const totalAmountElement = document.createElement('p');
+                totalAmountElement.textContent = `Total Amount: Rs.${totalAmount.toFixed(2)}`;
+                orderList.appendChild(totalAmountElement);
+            }
+        } else {
+            const noOrdersMessage = document.createElement('p');
+            noOrdersMessage.textContent = 'No orders have been placed yet.';
+            document.body.appendChild(noOrdersMessage);
+        }
+    </script>
+    
+</body>
+</html>

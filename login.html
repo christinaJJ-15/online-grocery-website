@@ -1,0 +1,87 @@
+<html>
+    <head>
+        <title></title>
+        <style>
+          .a1{
+          color: white;
+          }
+body {
+    background-size: cover;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+a{
+  text-decoration: none;
+}
+
+.container {
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 300px;
+}
+
+.login-form {
+  text-align: center;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-btn {
+  text-decoration: none;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 130px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #0056b3;
+}
+
+.signup-link {
+  margin-top: 10px;
+}
+
+.signup-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.signup-link a:hover {
+  text-decoration:none;
+}
+
+</style>
+</head>
+<body  background="pinkyyy.jpg">
+<div class="container">
+<form class="login-form" action="process.php" method="POST">
+  <h2>Login</h2>
+  <input type="text" name="username" placeholder="Username" class="input-field">
+  <input type="password" name="password" placeholder="Password" class="input-field">
+  <button type="submit" class="login-btn"class="a1">Login</button>
+  <p class="signup-link">Not a user? <a href="chriss.html">Sign up</a></p>
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,472 @@
+<html>
+    <head>
+        <title>Spices</title>
+    </head>
+    <style>
+ body{
+           background-size: cover;
+            }
+            td{
+                padding: 120px;
+            }
+            h1{
+                color:violet;
+            }
+         .product-card{
+            width:200px;
+            padding:10px;
+            border: 1px solid #170a0a;
+            text-align: center;
+         }
+         .product-card img{
+            width:100%;
+            height: auto;
+         }
+         .product-card h3{
+            margin-top: 10px;
+         }
+         .product-card p{
+            color:#170a0a;
+            font-weight: bold;
+         }
+         .product-card label{
+            color:black;
+            display: block;
+            margin-top: 10px;
+         }
+         .product-card input{
+            width:100%;
+            padding: 5px;
+            margin-top: 5px;
+         }
+         .product-card button{
+            width:100%;
+            padding: 10px;
+            margin-top: 10px;
+            background-color:#4CAF50;
+            color:white;
+            border:none;
+            cursor: pointer;
+         }
+         .product-card button:hover{
+            background-color: #45a049;
+         }
+         .r1{
+            color: white;
+         }
+    </style>
+    <body  background="pinkyyy.jpg">
+    <h1>SPICES</h1>
+    <a href="payment.html">Proceed to Payment</a>
+    <table>
+        <tr>
+            <td>
+                <div class="product-card">
+                   <img src="chilli.jpg">
+                   <h3>Chilli Powder</h3>
+                   <p>Price : Rs.250</p>
+                   <label for="quantity1">Quantity:</label><br>
+                   <select id="quantity1" class="quantity">
+                      <option value=""></option>
+                       <option value="1">1 kg</option>
+                       <option value="2">2 kg</option>
+                       <option value="3">3 kg</option>
+                       <option value="4">4 kg</option>
+                       <option value="5">5 kg</option>
+                       <label for="delivery_date1">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date1" class="delivery-date" required><br>
+                   </select>
+                   <span class="total-amount-1">Total Amount: Rs.0.00</span>
+                   <button onclick="addToCart('Chilli Powder', 250, 'quantity1','delivery_date1','1')">Add to Cart</button>
+                </div>
+               </td>
+               <td>
+                  <div class="product-card">
+                     <img src="turm.jpg">
+                     <h3>Turmeric Powder</h3>
+                     <p>Price : Rs.189</p>
+                     <label for="quantity2">Quantity:</label><br>
+                     <select id="quantity2" class="quantity">
+                        <option value=""></option>
+                         <option value="1">1 kg</option>
+                         <option value="2">2 kg</option>
+                         <option value="3">3 kg</option>
+                         <option value="4">4 kg</option>
+                         <option value="5">5 kg</option>
+                         <label for="delivery_date2">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date2" class="delivery-date" required><br>
+                     </select>
+                     <span class="total-amount-2">Total Amount: Rs.0.00</span>
+                     <button onclick="addToCart('Turmeric Powder', 189, 'quantity2','delivery_date2','2')">Add to Cart</button>
+                  </div>
+                 </td>
+                 <td>
+                  <div class="product-card">
+                     <img src="mustard.jpg">
+                     <h3>Mustard Seeds</h3>
+                     <p>Price : Rs.45</p>
+                     <label for="quantity3">Quantity:</label><br>
+                     <select id="quantity3" class="quantity">
+                        <option value=""></option>
+                         <option value="1">1 kg</option>
+                         <option value="2">2 kg</option>
+                         <option value="3">3 kg</option>
+                         <option value="4">4 kg</option>
+                         <option value="5">5 kg</option>
+                         <label for="delivery_date3">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date3" class="delivery-date" required><br>
+                     </select>
+                     <span class="total-amount-3">Total Amount: Rs.0.00</span>
+                     <button onclick="addToCart('Mustard Seeds', 45, 'quantity3','delivery_date3','3')">Add to Cart</button>
+                  </div>
+                 </td>
+        </tr>
+        <tr>
+         <td>
+            <div class="product-card">
+               <img src="cardamom.jpg">
+               <h3>Cardamom</h3>
+               <p>Price : Rs.120</p>
+               <label for="quantity4">Quantity:</label><br>
+               <select id="quantity4" class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date4">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date4" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-4">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Cardamom', 120, 'quantity4','delivery_date4','4')">Add to Cart</button>
+            </div>
+           </td>
+            <td>
+               <div class="product-card">
+                  <img src="bay.jpg">
+                  <h3>Bay Leaves</h3>
+                  <p>Price : Rs.149</p>
+                  <label for="quantity5">Quantity:</label><br>
+                  <select id="quantity5" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date5">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date5" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-5">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Bay Leaves', 149, 'quantity5','delivery_date5','5')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="cumin.jpg">
+                  <h3>Cumin Seeds</h3>
+                  <p>Price : Rs.180</p>
+                  <label for="quantity6">Quantity:</label><br>
+                  <select id="quantity6"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date6">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date6" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-6">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Cumin Seeds', 180, 'quantity6','delivery_date6','6')">Add to Cart</button>
+               </div>
+              </td>
+           </tr>
+           <tr>
+            <td>
+               <div class="product-card">
+                  <img src="pepper.jpg">
+                  <h3>Black Pepper</h3>
+                  <p>Price : Rs.320</p>
+                  <label for="quantity7">Quantity:</label><br>
+                  <select id="quantity7"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date7">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date7" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-7">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Black Pepper', 320, 'quantity7','delivery_date7','7')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="cloves.jpg">
+                  <h3>Cloves</h3>
+                  <p>Price : Rs.299</p>
+                  <label for="quantity8">Quantity:</label><br>
+                  <select id="quantity8"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date8">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date8" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-8">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Cloves', 299, 'quantity8','delivery_date8','8')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="cinnamon.jpg">
+                  <h3>cinnamon</h3>
+                  <p>Price : Rs.120</p>
+                  <label for="quantity9">Quantity:</label><br>
+                  <select id="quantity9"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date9">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date9" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-9">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Cinnamon', 120, 'quantity9','delivery_date9','9')">Add to Cart</button>
+               </div>
+              </td>
+           </tr>
+           <tr>
+            <td>
+               <div class="product-card">
+                  <img src="garam.jpg">
+                  <h3>Garam Masala</h3>
+                  <p>Price : Rs.220</p>
+                  <label for="quantity10">Quantity:</label><br>
+                  <select id="quantity10" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date10">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date10" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-10">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Garam Masala', 220, 'quantity10','delivery_date10','10')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="fennel.jpg">
+                  <h3>Fennel Seeds</h3>
+                  <p>Price : Rs.135</p>
+                  <label for="quantity11">Quantity:</label><br>
+                  <select id="quantity11"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date11">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date11" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-11">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Fennel Seeds', 135, 'quantity11','delivery_date11','11')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="fenugreek.jpg">
+                  <h3>Fenugreek Seeds</h3>
+                  <p>Price : Rs.120</p>
+                  <label for="quantity12">Quantity:</label><br>
+                  <select id="quantity12"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date12">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date12" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-12">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Fenugreek Seeds', 120, 'quantity12','delivery_date12','12')">Add to Cart</button>
+               </div>
+              </td>
+           </tr>
+           <tr>
+            <td>
+               <div class="product-card">
+                  <img src="ginger.jpg">
+                  <h3>Ginger</h3>
+                  <p>Price : Rs.135</p>
+                  <label for="quantity13">Quantity:</label><br>
+                  <select id="quantity13" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date13">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date13" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-13">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Ginger', 135, 'quantity13','delivery_date13','13')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="garlic.jpg">
+                  <h3>garlic</h3>
+                  <p>Price : Rs.179</p>
+                  <label for="quantity14">Quantity:</label><br>
+                  <select id="quantity14"class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date14">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date14" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-14">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Garlic', 179, 'quantity14','delivery_date14','14')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="greenchilli.jpg">
+                  <h3>Green chilli</h3>
+                  <p>Price : Rs.70</p>
+                  <label for="quantity15">Quantity:</label><br>
+                  <select id="quantity15" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date15">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date15" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-15">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Green Chilli', 70, 'quantity15','delivery_date15','15')">Add to Cart</button>
+               </div>
+              </td>
+           </tr>
+           <tr>
+            <td>
+               <div class="product-card">
+                  <img src="saffron.jpg">
+                  <h3>Saffron</h3>
+                  <p>Price : Rs.500</p>
+                  <label for="quantity16">Quantity:</label><br>
+                  <select id="quantity16" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date16">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date16" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-16">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Saffron', 500, 'quantity16','delivery_date16','16')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="sesame.jpg">
+                  <h3>Sesame Seeds</h3>
+                  <p>Price : Rs.90</p>
+                  <label for="quantity17">Quantity:</label><br>
+                  <select id="quantity17" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date17">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date17" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-17">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Sesame Seeds', 90, 'quantity17','delivery_date17','17')">Add to Cart</button>
+               </div>
+              </td>
+              <td>
+               <div class="product-card">
+                  <img src="star.jpg">
+                  <h3>Star Anise</h3>
+                  <p>Price : Rs.350</p>
+                  <label for="quantity18">Quantity:</label><br>
+                  <select id="quantity18" class="quantity">
+                     <option value=""></option>
+                      <option value="1">1 kg</option>
+                      <option value="2">2 kg</option>
+                      <option value="3">3 kg</option>
+                      <option value="4">4 kg</option>
+                      <option value="5">5 kg</option>
+                      <label for="delivery_date18">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date18" class="delivery-date" required><br>
+                  </select>
+                  <span class="total-amount-18">Total Amount: Rs.0.00</span>
+                  <button onclick="addToCart('Star Anise', 350, 'quantity18','delivery_date18','18')">Add to Cart</button>
+               </div>
+              </td>
+           </tr>
+    </table>
+    <script>
+         let cart = JSON.parse(localStorage.getItem('cart')) || {};
+
+function addToCart(productName, price, quantityInputId, dateInputId, productId) {
+    const quantitySelect = document.getElementById(quantityInputId);
+    const selectedQuantity = parseFloat(quantitySelect.value);
+    const deliveryDate = document.getElementById(dateInputId).value;
+    const totalAmountSpan = document.querySelector(`.total-amount-${productId}`); // Select the corresponding total amount span
+
+    if (selectedQuantity > 0) {
+        const item = {
+            name: productName,
+            price: price,
+            quantity: selectedQuantity,
+        };
+  // Calculate the total amount for this order
+  const totalAmount = price * selectedQuantity;
+
+// Check if there are orders for the selected delivery date
+if (!cart[deliveryDate]) {
+    cart[deliveryDate] = [item];
+} else {
+    cart[deliveryDate].push(item);
+}
+
+// Store updated cart data in local storage
+localStorage.setItem('cart', JSON.stringify(cart));
+
+// Update the displayed total amount
+totalAmountSpan.textContent = `Total Amount: Rs.${totalAmount.toFixed(2)}`;
+alert('Product added to cart successfully!');
+} else {
+alert('Please select a quantity.');
+}
+}
+  </script>
+    </body>
+</html>

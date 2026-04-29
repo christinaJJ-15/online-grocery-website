@@ -1,0 +1,345 @@
+<html>
+    <head>
+        <title>Seafood</title>
+        <style>
+body{
+           background-size: cover;
+            }
+            td{
+                padding: 120px;
+            }
+            h1{
+                color:violet;
+            }
+         .product-card{
+            width:200px;
+            padding:10px;
+            border: 1px solid #140a0a;
+            text-align: center;
+         }
+         .product-card img{
+            width:100%;
+            height: auto;
+         }
+         .product-card h3{
+            margin-top: 10px;
+         }
+         .product-card p{
+            color:black;
+            font-weight: bold;
+         }
+         .product-card label{
+            color:black;
+            display: block;
+            margin-top: 10px;
+         }
+         .product-card input{
+            width:100%;
+            padding: 5px;
+            margin-top: 5px;
+         }
+         .product-card button{
+            width:100%;
+            padding: 10px;
+            margin-top: 10px;
+            background-color:#4CAF50;
+            color:white;
+            border:none;
+            cursor: pointer;
+         }
+         .product-card button:hover{
+            background-color: #45a049;
+         }
+        </style>
+    </head>
+    <body  background="pinkyyy.jpg">
+        <h1>SEAFOOD AND MEATS</h1>
+        <a href="payment.html">Proceed to Payment</a>
+        <table>
+            <tr>
+        <td>
+            <div class="product-card">
+               <img src="shad.jpg">
+               <h3>Shad Fish</h3>
+               <p>Price : Rs.290</p>
+               <label for="quantity1">Quantity:</label><br>
+               <select id="quantity1" class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date1">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date1" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-1">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Shad Fish', 290, 'quantity1','delivery_date1','1')">Add to Cart</button>
+            </div>
+           </td>
+           <td>
+            <div class="product-card">
+               <img src="crab.jpg">
+               <h3>Crab</h3>
+               <p>Price : Rs.150</p>
+               <label for="quantity2">Quantity:</label><br>
+               <select id="quantity2"class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date2">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date2" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-2">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Crab', 150, 'quantity2','delivery_date2','2')">Add to Cart</button>
+            </div>
+           </td>
+           <td>
+            <div class="product-card">
+               <img src="squid.jpg">
+               <h3>Squid</h3>
+               <p>Price : Rs.150</p>
+               <label for="quantity3">Quantity:</label><br>
+               <select id="quantity3"class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date3">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date3" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-3">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Squid', 150, 'quantity3','delivery_date3','3')">Add to Cart</button>
+            </div>
+           </td>
+    </tr>
+    <tr>
+        <td>
+            <div class="product-card">
+               <img src="lobster.jpg">
+               <h3>Lobster</h3>
+               <p>Price : Rs.220</p>
+               <label for="quantity4">Quantity:</label><br>
+               <select id="quantity4"class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date4">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date4" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-4">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Lobster', 220, 'quantity4','delivery_date4','4')">Add to Cart</button>
+            </div>
+           </td>
+           <td>
+            <div class="product-card">
+               <img src="prawn.jpg">
+               <h3>Prawn</h3>
+               <p>Price : Rs.300</p>
+               <label for="quantity5">Quantity:</label><br>
+               <select id="quantity5"class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date5">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date5" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-5">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Prawn', 300, 'quantity5','delivery_date5','5')">Add to Cart</button>
+            </div>
+           </td>
+           <td>
+            <div class="product-card">
+               <img src="raw1.jpg">
+               <h3>Chicken Boneless</h3>
+               <p>Price : Rs.300</p>
+               <label for="quantity6">Quantity:</label><br>
+               <select id="quantity6"class="quantity">
+                  <option value=""></option>
+                   <option value="1">1 kg</option>
+                   <option value="2">2 kg</option>
+                   <option value="3">3 kg</option>
+                   <option value="4">4 kg</option>
+                   <option value="5">5 kg</option>
+                   <label for="delivery_date6">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date6" class="delivery-date" required><br>
+               </select>
+               <span class="total-amount-6">Total Amount: Rs.0.00</span>
+               <button onclick="addToCart('Chicken Boneless', 300, 'quantity6','delivery_date6','6')">Add to Cart</button>
+            </div>
+           </td>
+    </tr>
+    <tr>
+      <td>
+         <div class="product-card">
+            <img src="Chicken.jpg">
+            <h3>Leg piece</h3>
+            <p>Price : Rs.240</p>
+            <label for="quantity7">Quantity:</label><br>
+            <select id="quantity7"class="quantity">
+               <option value=""></option>
+                <option value="1">1 kg</option>
+                <option value="2">2 kg</option>
+                <option value="3">3 kg</option>
+                <option value="4">4 kg</option>
+                <option value="5">5 kg</option>
+                <label for="delivery_date7">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date7" class="delivery-date" required><br>
+            </select>
+            <span class="total-amount-7">Total Amount: Rs.0.00</span>
+            <button onclick="addToCart('Leg Piece', 240, 'quantity7','delivery-date7','7')">Add to Cart</button>
+         </div>
+        </td>
+        <td>
+         <div class="product-card">
+            <img src="liver.jpg">
+            <h3>Chicken Liver</h3>
+            <p>Price : Rs.120</p>
+            <label for="quantity8">Quantity:</label><br>
+            <select id="quantity8"class="quantity">
+               <option value=""></option>
+                <option value="1">1 kg</option>
+                <option value="2">2 kg</option>
+                <option value="3">3 kg</option>
+                <option value="4">4 kg</option>
+                <option value="5">5 kg</option>
+                <label for="delivery_date8">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date8" class="delivery-date" required><br>
+            </select>
+            <span class="total-amount-8">Total Amount: Rs.0.00</span>
+            <button onclick="addToCart('Chicken Liver', 120, 'quantity8','delivery_date8','8')">Add to Cart</button>
+         </div>
+        </td>
+        <td>
+         <div class="product-card">
+            <img src="gmeat.jpg">
+            <h3>Goat Meat</h3>
+            <p>Price : Rs.520</p>
+            <label for="quantity9">Quantity:</label><br>
+            <select id="quantity9"class="quantity">
+               <option value=""></option>
+                <option value="1">1 kg</option>
+                <option value="2">2 kg</option>
+                <option value="3">3 kg</option>
+                <option value="4">4 kg</option>
+                <option value="5">5 kg</option>
+                <label for="delivery_date9">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date9" class="delivery-date" required><br>
+            </select>
+            <span class="total-amount-9">Total Amount: Rs.0.00</span>
+            <button onclick="addToCart('Goat Meat', 520, 'quantity9','delivery_date9','9')">Add to Cart</button>
+         </div>
+        </td>
+    </tr>
+    <tr>
+      <td>
+         <div class="product-card">
+            <img src="gliver.jpg">
+            <h3>Goat Liver</h3>
+            <p>Price : Rs.440</p>
+            <label for="quantity10">Quantity:</label><br>
+            <select id="quantity10"class="quantity">
+               <option value=""></option>
+                <option value="1">1 kg</option>
+                <option value="2">2 kg</option>
+                <option value="3">3 kg</option>
+                <option value="4">4 kg</option>
+                <option value="5">5 kg</option>
+                <label for="delivery_date10">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date10" class="delivery-date" required><br>
+            </select>
+            <span class="total-amount-10">Total Amount: Rs.0.00</span>
+            <button onclick="addToCart('Goat Liver', 440, 'quantity10','delivery_date10','10')">Add to Cart</button>
+         </div>
+        </td>
+        <td>
+         <div class="product-card">
+            <img src="gleg.jpg">
+            <h3>Goat Leg</h3>
+            <p>Price : Rs.225</p>
+            <label for="quantity11">Quantity:</label><br>
+            <select id="quantity11"class="quantity">
+               <option value=""></option>
+                <option value="1">1 kg</option>
+                <option value="2">2 kg</option>
+                <option value="3">3 kg</option>
+                <option value="4">4 kg</option>
+                <option value="5">5 kg</option>
+                <label for="delivery_date11">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date11" class="delivery-date" required><br>
+            </select>
+            <span class="total-amount-11">Total Amount: Rs.0.00</span>
+            <button onclick="addToCart('Goat Leg', 225, 'quantity11','delivery_date11','11')">Add to Cart</button>
+         </div>
+        </td>
+        <td>
+         <div class="product-card">
+            <img src="beef.jpg">
+            <h3>Beef</h3>
+            <p>Price : Rs.200</p>
+            <label for="quantity12">Quantity:</label><br>
+            <select id="quantity12"class="quantity">
+               <option value=""></option>
+                <option value="1">1 kg</option>
+                <option value="2">2 kg</option>
+                <option value="3">3 kg</option>
+                <option value="4">4 kg</option>
+                <option value="5">5 kg</option>
+                <label for="delivery_date12">Delivery Date:</label><br>
+                       <input type="date" id="delivery_date12" class="delivery-date" required><br>
+            </select>
+            <span class="total-amount-12">Total Amount: Rs.0.00</span>
+            <button onclick="addToCart('Beef', 200, 'quantity12','delivery_date12','12')">Add to Cart</button>
+         </div>
+        </td>
+    </tr>
+    </table>
+    <script>
+      let cart = JSON.parse(localStorage.getItem('cart')) || {};
+
+function addToCart(productName, price, quantityInputId, dateInputId, productId) {
+    const quantitySelect = document.getElementById(quantityInputId);
+    const selectedQuantity = parseFloat(quantitySelect.value);
+    const deliveryDate = document.getElementById(dateInputId).value;
+    const totalAmountSpan = document.querySelector(`.total-amount-${productId}`); // Select the corresponding total amount span
+
+    if (selectedQuantity > 0) {
+        const item = {
+            name: productName,
+            price: price,
+            quantity: selectedQuantity,
+        };
+  // Calculate the total amount for this order
+  const totalAmount = price * selectedQuantity;
+
+// Check if there are orders for the selected delivery date
+if (!cart[deliveryDate]) {
+    cart[deliveryDate] = [item];
+} else {
+    cart[deliveryDate].push(item);
+}
+
+// Store updated cart data in local storage
+localStorage.setItem('cart', JSON.stringify(cart));
+
+// Update the displayed total amount
+totalAmountSpan.textContent = `Total Amount: Rs.${totalAmount.toFixed(2)}`;
+alert('Product added to cart successfully!');
+} else {
+alert('Please select a quantity.');
+}
+}
+  </script>
+    </body>
+</html>
